@@ -4,8 +4,6 @@
 
 === Documentation ===
 
-==== JavaDocs ====
-
 * 0.5.3: [[JavaDoc | http://cowtowncoder.github.com/java-classmate/javadoc/0.5.3/]]
 
 === Artifacts ===
