@@ -1,14 +1,14 @@
-# Home: Java ClassMate
+== Home: Java ClassMate ==
 
 (to be written!)
 
-## Documentation
+=== Documentation ===
 
-JavaDocs:
+==== JavaDocs ====
 
 * 0.5.3: [[JavaDoc | http://cowtowncoder.github.com/java-classmate/javadoc/0.5.3/]]
 
-## Artifacts
+=== Artifacts ===
 
 Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]],from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
