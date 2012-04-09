@@ -14,3 +14,9 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 Here are quick links to the central Maven repository for manual downloading:
 
 * 0.5.4: [[jar | http://repo2.maven.org/maven2/com/fasterxml/classmate/0.5.4/classmate-0.5.4.jar]]
+
+## Related
+
+ClassMate is not the only library that aims to help dealing with generic types. Others I am aware of are:
+
+* [TypeTools](https://github.com/jhalterman/typetools)
