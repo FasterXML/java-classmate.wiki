@@ -21,7 +21,7 @@ Here are quick links to the central Maven repository for manual downloading:
 
 Here are some projects that are known to make use of ClassMate (often embedded using Shade plug-in):
 
-* [Hibernate](http://www.hibernate.org/) (4.x+): ORM framework
+* [Hibernate](http://www.hibernate.org/) (planned for version 5.x): ORM framework
 * [jDBI](https://github.com/brianm/jdbi): Database access library
 * [Netty](https://netty.io/) (planned for version 4.x): High-performance networking library
 
