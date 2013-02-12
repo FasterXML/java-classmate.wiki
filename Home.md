@@ -17,6 +17,14 @@ Here are quick links to the central Maven repository for manual downloading:
 * 0.8.0: [[jar | http://repo2.maven.org/maven2/com/fasterxml/classmate/0.8.0/classmate-0.8.0.jar]]
 * 0.5.4: [[jar | http://repo2.maven.org/maven2/com/fasterxml/classmate/0.5.4/classmate-0.5.4.jar]]
 
+## Projects that use ClassMate
+
+Here are some projects that are known to make use of ClassMate (often embedded using Shade plug-in):
+
+* [Hibernate](http://www.hibernate.org/) (4.x+): ORM framework
+* [jDBI](https://github.com/brianm/jdbi): Database access library
+* [Netty](https://netty.io/) (planned for version 4.x): High-performance networking library
+
 ## Related
 
 ClassMate is not the only library that aims to help dealing with generic types. Others I am aware of are:
