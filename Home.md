@@ -23,7 +23,7 @@ Here are some projects that are known to make use of ClassMate (often embedded u
 
 * [Hibernate](http://www.hibernate.org/) (planned for version 5.x): ORM framework
 * [jDBI](https://github.com/brianm/jdbi): Database access library
-* [Netty](https://netty.io/) (planned for version 4.x): High-performance networking library
+* [Netty](https://netty.io/): High-performance networking library -- MAY use ClassMate (or some subset of functionality) for version 4.x -- not yet decided.
 
 ## Related
 
