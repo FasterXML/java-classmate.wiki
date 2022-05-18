@@ -5,7 +5,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
-* 1.3: [[JavaDoc | http://FasterXML.github.com/java-classmate/javadoc/1.3/]]
+* 1.3: [[JavaDoc | http://FasterXML.github.io/java-classmate/javadoc/1.3/]]
 
 ## Artifacts
 
