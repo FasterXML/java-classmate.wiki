@@ -5,7 +5,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
-* JavaDocs: [Javadoc](https://javadoc.io/badge/com.fasterxml/classmate.svg) (http://www.javadoc.io/doc/com.fasterxml/classmate)
+* [Javadocs](http://www.javadoc.io/doc/com.fasterxml/classmate) (latest, 1.6)
 
 ## Artifacts
 
