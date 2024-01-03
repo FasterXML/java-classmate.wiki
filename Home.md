@@ -11,7 +11,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 * [1.6](https://www.javadoc.io/doc/com.fasterxml/classmate/1.6.0/index.html)
 * [1.5](https://www.javadoc.io/doc/com.fasterxml/classmate/1.5.1/index.html)
 
-### Release notes:
+### Release notes
 
 * [Latest](https://github.com/FasterXML/java-classmate/blob/master/VERSION.txt)
 
