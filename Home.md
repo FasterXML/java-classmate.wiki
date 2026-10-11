@@ -7,6 +7,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs
 
+* [1.8](https://www.javadoc.io/doc/com.fasterxml/classmate/1.8.0/index.html)
 * [1.7](https://www.javadoc.io/doc/com.fasterxml/classmate/1.7.0/index.html)
 * [1.6](https://www.javadoc.io/doc/com.fasterxml/classmate/1.6.0/index.html)
 * [1.5](https://www.javadoc.io/doc/com.fasterxml/classmate/1.5.1/index.html)
@@ -21,6 +22,7 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]],from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
 Here are quick links to the central Maven repository for manual downloading:
 
+* 1.8: [jar](http://repo2.maven.org/maven2/com/fasterxml/classmate/1.8.0/classmate-1.8.0.jar) (1.8.0)
 * 1.7: [jar](http://repo2.maven.org/maven2/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar) (1.7.3)
 * 1.6: [jar](http://repo2.maven.org/maven2/com/fasterxml/classmate/1.6.0/classmate-1.6.0.jar) (1.6.0)
 * 1.5: [jar](http://repo2.maven.org/maven2/com/fasterxml/classmate/1.5.1/classmate-1.5.1.jar) (1.5.1)
